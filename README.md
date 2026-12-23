@@ -21,7 +21,7 @@
 
 ---
 
-## 👨‍💻 About Me
+##  About Me
 
 ```javascript
 const shivansh = {
@@ -55,9 +55,10 @@ const shivansh = {
 
 ---
 
-## 🛠️ Tech Stack & Tools
+##  Tech Stack & Tools
+<div align="center">
 
-### 💻 Frontend Development
+**Frontend Development**
 
 <div align="center">
 
@@ -65,7 +66,7 @@ const shivansh = {
 
 </div>
 
-### ⚙️ Backend Development & Database
+**Backend Development & Database**
 
 <div align="center">
 
@@ -73,7 +74,7 @@ const shivansh = {
 
 </div>
 
-### 🔧 Tools & Platforms
+**Tools & Platforms**
 
 <div align="center">
 
@@ -81,7 +82,7 @@ const shivansh = {
 
 </div>
 
-### 🧩 Other Technologies
+**Other Technologies**
 
 <div align="center">
 
@@ -92,10 +93,9 @@ const shivansh = {
 <img src="https://img.shields.io/badge/Generative_AI-0B1120?style=for-the-badge&logo=openai&logoColor=38BDF8" alt="Generative AI" />
 
 </div>
+</div>
 
----
-
-## 🚀 Featured Projects
+##  Featured Projects
 
 <table>
 <tr>
@@ -142,7 +142,7 @@ Developing responsive web interfaces with reusable components, API integration, 
 
 ---
 
-## 🏅 Coding Achievements
+##  Coding Achievements
 
 <div align="center">
 
@@ -163,7 +163,7 @@ Developing responsive web interfaces with reusable components, API integration, 
 
 ---
 
-## 📊 GitHub Analytics
+##  GitHub Analytics
 
 <div align="center">
 
@@ -187,7 +187,7 @@ Developing responsive web interfaces with reusable components, API integration, 
 
 ---
 
-## 🔥 GitHub Contribution Streak
+##  GitHub Contribution Streak
 
 <div align="center">
 
@@ -197,17 +197,8 @@ Developing responsive web interfaces with reusable components, API integration, 
 
 ---
 
-## 🏆 GitHub Trophies
 
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=shiv4nsh-tiw4ri&theme=algolia&no-frame=true&no-bg=true&margin-w=4&row=1" width="100%" alt="GitHub Trophies" />
-
-</div>
-
----
-
-## 🐍 Contribution Activity
+##  Contribution Activity
 
 <div align="center">
 
@@ -217,7 +208,7 @@ Developing responsive web interfaces with reusable components, API integration, 
 
 ---
 
-## 🤝 Let's Connect!
+##  Let's Connect!
 
 <div align="center">
 
