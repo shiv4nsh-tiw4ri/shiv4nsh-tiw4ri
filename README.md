@@ -13,8 +13,8 @@
  
 <p align="center">
   <a href="#about">About</a> ·
-  <a href="#stack">Tech Stack</a> ·
   <a href="#work">Projects</a> ·
+  <a href="#stack">Tech Stack</a> ·
   <a href="#activity">Activity</a> ·
   <a href="#connect">Connect</a>
 </p>
@@ -34,18 +34,6 @@ I build responsive, accessible web applications with **React, Next.js and JavaSc
 | UI Development | Full Stack | Problem Solving |
 | :---: | :---: | :---: |
 | Responsive, accessible, reusable components | REST and GraphQL APIs, Node.js, MongoDB | Data structures, algorithms and clean logic |
- 
-<a name="stack"></a>
- 
-## Tech Stack
- 
-| Area | Tools |
-| :--- | :--- |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,bootstrap,materialui" height="36" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Redux, Tailwind CSS, Bootstrap, Material UI" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,django,python,java,graphql" height="36" alt="Node.js, Express, Django, Python, Java, GraphQL" /> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=mongodb,mysql" height="36" alt="MongoDB, MySQL" /> |
-| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel" height="36" alt="Git, GitHub, VS Code, Postman, Figma, Vercel" /> |
-| **Also** | REST APIs · Shopify · Generative AI |
  
 <a name="work"></a>
  
@@ -83,6 +71,18 @@ Responsive interfaces with reusable components, API integration and dynamic data
  
 </details>
  
+<a name="stack"></a>
+ 
+## Tech Stack
+ 
+| Area | Tools |
+| :--- | :--- |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,bootstrap,materialui" height="36" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Redux, Tailwind CSS, Bootstrap, Material UI" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,django,python,java,graphql" height="36" alt="Node.js, Express, Django, Python, Java, GraphQL" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mongodb,mysql" height="36" alt="MongoDB, MySQL" /> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel" height="36" alt="Git, GitHub, VS Code, Postman, Figma, Vercel" /> |
+| **Also** | REST APIs · Shopify · Generative AI |
+ 
 ## Problem Solving
  
 <div align="center">
@@ -99,12 +99,14 @@ Responsive interfaces with reusable components, API integration and dynamic data
  
 <div align="center">
  
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shiv4nsh-tiw4ri&theme=github_dark" alt="Contributions over the past year" />
+ 
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shiv4nsh-tiw4ri&theme=github_dark" alt="GitHub stats" />
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shiv4nsh-tiw4ri&theme=github_dark" alt="Repositories by language" />
  
 <img width="90%" src="https://streak-stats.demolab.com?user=shiv4nsh-tiw4ri&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
  
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shiv4nsh-tiw4ri&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=shiv4nsh-tiw4ri&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
  
 <img width="100%" src="https://raw.githubusercontent.com/shiv4nsh-tiw4ri/shiv4nsh-tiw4ri/output/github-contribution-grid-snake-dark.svg" alt="Contribution graph animation" />
  
