@@ -1,225 +1,236 @@
+# 👋 Hey there, I'm Shivansh!
 
-# Hey, I'm Shivansh Tiwari 👋
+\<div align="center">
 
-<div align="center">
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:164E8A,100:38BDF8&height=200&section=header&text=SHIVANSH&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=Frontend%20Developer%20%7C%20React.js%20%7C%20Full%20Stack%20Developer&descSize=15&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0B1120,50:164E8A,100:38BDF8\&height=200\&section=header\&text=SHIVANSH\&fontSize=65\&fontColor=FFFFFF\&fontAlignY=38\&desc=Frontend%20Developer%20%7C%20React.js%20%7C%20Full%20Stack%20Developer\&descSize=15\&descAlignY=58\&animation=fadeIn)" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0B1120&height=3&section=header" width="100%" />
+\<h3>🚀 Frontend Developer | React.js Developer | Full Stack Enthusiast\</h3>
 
-### Software Developer | React.js | Next.js | Full Stack Development
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Applications;React+%7C+Next.js+%7C+JavaScript;Exploring+Full+Stack+Development;Turning+Ideas+Into+Reality;Always+Learning+Something+New](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=21\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Building+Modern+Web+Applications;React+%7C+Next.js+%7C+JavaScript;Exploring+Full+Stack+Development;Turning+Ideas+Into+Reality;Always+Learning+Something+New)!" alt="Typing SVG" />
 
-Building responsive, scalable, and user-focused web applications.
+\<a href="[https://github.com/shiv4nsh-tiw4ri](https://github.com/shiv4nsh-tiw4ri)">
+\<img src="[https://img.shields.io/github/followers/shiv4nsh-tiw4ri?style=for-the-badge&logo=github&label=Followers&color=0EA5E9](https://img.shields.io/github/followers/shiv4nsh-tiw4ri?style=for-the-badge\&logo=github\&label=Followers\&color=0EA5E9)" />
+\</a>
+\<img src="[https://img.shields.io/github/stars/shiv4nsh-tiw4ri?affiliations=OWNER&style=for-the-badge&logo=github&color=0284C7](https://img.shields.io/github/stars/shiv4nsh-tiw4ri?affiliations=OWNER\&style=for-the-badge\&logo=github\&color=0284C7)" />
+\<img src="[https://komarev.com/ghpvc/?username=shiv4nsh-tiw4ri&style=for-the-badge&color=38BDF8](https://komarev.com/ghpvc/?username=shiv4nsh-tiw4ri\&style=for-the-badge\&color=38BDF8)" />
 
-<br/>
-
-<a href="https://github.com/shiv4nsh-tiw4ri">
-  <img src="https://img.shields.io/badge/GitHub-shiv4nsh--tiw4ri-181717?style=flat-square&logo=github" alt="GitHub" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=shiv4nsh-tiw4ri&style=flat-square&color=2563EB&label=Profile+Views" alt="Profile Views" />
-
-</div>
+\</div>
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
-I'm a Web Developer passionate about building modern web applications and solving real-world problems through technology.
+```javascript
+const shivansh = {
+    role: "Web Developer",
+    experience: "Professional Web Development",
+    currentlyWorking: ["React.js", "JavaScript", "Next.js"],
+    learning: ["System Design", "Backend Development", "DSA"],
+    technologies: ["React", "Node.js", "Express", "MongoDB"],
+    interests: [
+        "Full Stack Development",
+        "Building Products",
+        "Problem Solving",
+        "System Design"
+    ],
+    achievements: [
+        "400+ Coding Problems Solved",
+        "4-Star HackerRank in Java & Algorithms"
+    ],
+    goal: "Become a skilled Software Engineer",
+    funFact: "I enjoy turning complex problems into simple solutions!"
+};
+```
 
-Currently working with React.js and modern frontend technologies, while expanding my expertise in backend development, system design, and software engineering.
-
-- 💻 Professional experience in frontend and web application development.
-- ⚛️ Building applications using React.js, Next.js, and JavaScript.
-- 🔧 Working with REST APIs, GraphQL, and backend technologies.
-- 🧠 Practicing Data Structures, Algorithms, and System Design.
-- 🚀 Interested in building scalable products and becoming a well-rounded Software Engineer.
-- 🤝 Open to meaningful collaborations and challenging opportunities.
-
----
-
-## Technical Skills
-
-<div align="center">
-
-**Frontend Development**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,bootstrap" alt="Frontend Skills" />
-
-<br/><br/>
-
-**Backend Development & Database**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,python,java,django" alt="Backend Skills" />
-
-<br/><br/>
-
-**Tools & Platforms**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel" alt="Development Tools" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/GraphQL-0B1120?style=flat-square&logo=graphql&logoColor=E10098" alt="GraphQL" />
-<img src="https://img.shields.io/badge/REST%20APIs-0B1120?style=flat-square&logo=fastapi&logoColor=38BDF8" alt="REST APIs" />
-<img src="https://img.shields.io/badge/Material%20UI-0B1120?style=flat-square&logo=mui&logoColor=007FFF" alt="Material UI" />
-<img src="https://img.shields.io/badge/Shopify-0B1120?style=flat-square&logo=shopify&logoColor=96BF48" alt="Shopify" />
-
-</div>
+- 🔭 Currently working on modern, scalable, and responsive web applications.
+- 🌱 Exploring full-stack development, system design, and backend technologies.
+- 💡 Passionate about clean code, intuitive UI, and great user experiences.
+- 🧠 Practicing Data Structures and Algorithms.
+- 🏆 Solved 400+ coding problems across LeetCode, GeeksforGeeks, and HackerRank.
+- 🤝 Open to collaborating on interesting projects and innovative ideas.
+- ⚡ Always learning, building, and improving!
 
 ---
 
-## Featured Projects
+## 🛠️ Tech Stack & Tools
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 💻 Frontend Development
 
-<h3 align="center">📚 Udaan Tracker</h3>
+\<div align="center">
 
-<p align="center"><b>Personal Study & Productivity Platform</b></p>
+\<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,bootstrap&theme=dark](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,bootstrap\&theme=dark)" />
 
-A full-stack application to organize learning, manage study sessions, and track academic progress.
+\</div>
 
-**Key Features**
+### ⚙️ Backend Development & Database
 
-- Subject, chapter, and topic management.
-- Study timer with session tracking.
-- Learning and revision progress.
-- User authentication and protected APIs.
-- Responsive dashboard with dark mode.
+\<div align="center">
 
-**Tech Stack**
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,python,java,django&theme=dark](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,python,java,django\&theme=dark)" />
 
-`Next.js` `React` `TypeScript` `MongoDB` `Tailwind CSS`
+\</div>
 
-<p align="center">
-<a href="https://github.com/shiv4nsh-tiw4ri/Udaan-Tracker">View Repository →</a>
-</p>
+### 🔧 Tools & Platforms
 
-</td>
+\<div align="center">
 
-<td width="50%" valign="top">
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel,graphql&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel,graphql\&theme=dark)" />
 
-<h3 align="center">🌐 Web Application Development</h3>
+\</div>
 
-<p align="center"><b>Modern Frontend Experiences</b></p>
+### 🧩 Other Technologies
 
-Developing responsive and interactive web applications with reusable components and efficient API integration.
+\<div align="center">
 
-**Key Highlights**
+\<img src="[https://img.shields.io/badge/Material_UI-0B1120?style=for-the-badge&logo=mui&logoColor=38BDF8](https://img.shields.io/badge/Material_UI-0B1120?style=for-the-badge\&logo=mui\&logoColor=38BDF8)" />
+\<img src="[https://img.shields.io/badge/Shopify-0B1120?style=for-the-badge&logo=shopify&logoColor=96BF48](https://img.shields.io/badge/Shopify-0B1120?style=for-the-badge\&logo=shopify\&logoColor=96BF48)" />
+\<img src="[https://img.shields.io/badge/REST_API-0B1120?style=for-the-badge&logo=fastapi&logoColor=38BDF8](https://img.shields.io/badge/REST_API-0B1120?style=for-the-badge\&logo=fastapi\&logoColor=38BDF8)" />
+\<img src="[https://img.shields.io/badge/GraphQL-0B1120?style=for-the-badge&logo=graphql&logoColor=E10098](https://img.shields.io/badge/GraphQL-0B1120?style=for-the-badge\&logo=graphql\&logoColor=E10098)" />
+\<img src="[https://img.shields.io/badge/Generative_AI-0B1120?style=for-the-badge&logo=openai&logoColor=38BDF8](https://img.shields.io/badge/Generative_AI-0B1120?style=for-the-badge\&logo=openai\&logoColor=38BDF8)" />
 
-- Responsive and accessible interfaces.
-- Reusable component architecture.
-- REST and GraphQL integration.
-- Performance-focused development.
-- Modern UI implementation.
-
-**Tech Stack**
-
-`React.js` `JavaScript` `Material UI` `GraphQL` `REST APIs`
-
-</td>
-</tr>
-</table>
+\</div>
 
 ---
 
-## Problem Solving & Achievements
+## 🚀 Featured Projects
 
-<div align="center">
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-<table>
-<tr>
-<td align="center" width="33%">
+\<h3 align="center">📚 Udaan Tracker\</h3>
 
-<h2>400+</h2>
+\<p align="center">Personal Study & Productivity Dashboard\</p>
 
-**Coding Problems**
+A full-stack study tracking application designed to manage subjects, chapters, topics, and study sessions. Features authentication, progress tracking, revision management, and a timer system.
 
-Across multiple platforms.
+\<p align="center">
+\<img src="[https://img.shields.io/badge/Next.js-0B1120?style=flat-square&logo=nextdotjs&logoColor=FFFFFF](https://img.shields.io/badge/Next.js-0B1120?style=flat-square\&logo=nextdotjs\&logoColor=FFFFFF)" />
+\<img src="[https://img.shields.io/badge/React-0B1120?style=flat-square&logo=react&logoColor=38BDF8](https://img.shields.io/badge/React-0B1120?style=flat-square\&logo=react\&logoColor=38BDF8)" />
+\<img src="[https://img.shields.io/badge/TypeScript-0B1120?style=flat-square&logo=typescript&logoColor=3178C6](https://img.shields.io/badge/TypeScript-0B1120?style=flat-square\&logo=typescript\&logoColor=3178C6)" />
+\<img src="[https://img.shields.io/badge/MongoDB-0B1120?style=flat-square&logo=mongodb&logoColor=47A248](https://img.shields.io/badge/MongoDB-0B1120?style=flat-square\&logo=mongodb\&logoColor=47A248)" />
+\<img src="[https://img.shields.io/badge/Tailwind-0B1120?style=flat-square&logo=tailwindcss&logoColor=38BDF8](https://img.shields.io/badge/Tailwind-0B1120?style=flat-square\&logo=tailwindcss\&logoColor=38BDF8)" />
+\</p>
 
-</td>
-<td align="center" width="33%">
+\<p align="center">
+\<a href="[https://github.com/shiv4nsh-tiw4ri/Udaan-Tracker](https://github.com/shiv4nsh-tiw4ri/Udaan-Tracker)">View Repository →\</a>
+\</p>
 
-<h2>4-Star</h2>
+\</td>
+\<td width="50%" valign="top">
 
-**HackerRank**
+\<h3 align="center">🌐 Web Applications\</h3>
 
-Java & Algorithms.
+\<p align="center">Modern & Responsive Web Experiences\</p>
 
-</td>
-<td align="center" width="33%">
+Developing responsive web interfaces with reusable components, API integration, dynamic data rendering, and a focus on performance and accessibility.
 
-<h2>4 Badges</h2>
+\<p align="center">
+\<img src="[https://img.shields.io/badge/React-0B1120?style=flat-square&logo=react&logoColor=38BDF8](https://img.shields.io/badge/React-0B1120?style=flat-square\&logo=react\&logoColor=38BDF8)" />
+\<img src="[https://img.shields.io/badge/JavaScript-0B1120?style=flat-square&logo=javascript&logoColor=F7DF1E](https://img.shields.io/badge/JavaScript-0B1120?style=flat-square\&logo=javascript\&logoColor=F7DF1E)" />
+\<img src="[https://img.shields.io/badge/Material_UI-0B1120?style=flat-square&logo=mui&logoColor=38BDF8](https://img.shields.io/badge/Material_UI-0B1120?style=flat-square\&logo=mui\&logoColor=38BDF8)" />
+\<img src="[https://img.shields.io/badge/GraphQL-0B1120?style=flat-square&logo=graphql&logoColor=E10098](https://img.shields.io/badge/GraphQL-0B1120?style=flat-square\&logo=graphql\&logoColor=E10098)" />
+\<img src="[https://img.shields.io/badge/REST_API-0B1120?style=flat-square&logo=fastapi&logoColor=38BDF8](https://img.shields.io/badge/REST_API-0B1120?style=flat-square\&logo=fastapi\&logoColor=38BDF8)" />
+\</p>
 
-**LeetCode**
-
-2 × 50-day and 2 × 100-day badges.
-
-</td>
-</tr>
-</table>
-
-<a href="https://leetcode.com/">
-  <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" />
-</a>
-<a href="https://www.hackerrank.com/">
-  <img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=flat-square&logo=hackerrank&logoColor=white" alt="HackerRank" />
-</a>
-<a href="https://www.geeksforgeeks.org/">
-  <img src="https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" />
-</a>
-
-</div>
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## GitHub Statistics
+## 🏅 Coding Achievements
 
-<div align="center">
+\<div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shiv4nsh-tiw4ri&theme=github_dark" alt="GitHub Profile Summary" />
+\<img src="[https://img.shields.io/badge/400%2B-Problems%20Solved-0EA5E9?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/400%2B-Problems%20Solved-0EA5E9?style=for-the-badge\&logo=leetcode\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/4%20Star-HackerRank-22C55E?style=for-the-badge&logo=hackerrank&logoColor=white](https://img.shields.io/badge/4%20Star-HackerRank-22C55E?style=for-the-badge\&logo=hackerrank\&logoColor=white)" />
 
-<br/>
+\<br/>\<br/>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shiv4nsh-tiw4ri&theme=github_dark" alt="GitHub Stats" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shiv4nsh-tiw4ri&theme=github_dark" alt="Repository Languages" />
+\<a href="[https://leetcode.com/](https://leetcode.com/)">
+\<img src="[https://img.shields.io/badge/LeetCode-2×%2050%20Day%20%7C%202×%20100%20Day%20Badges-0B1120?style=for-the-badge&logo=leetcode&logoColor=FFA116](https://img.shields.io/badge/LeetCode-2×%2050%20Day%20%7C%202×%20100%20Day%20Badges-0B1120?style=for-the-badge\&logo=leetcode\&logoColor=FFA116)" />
+\</a>
 
-<br/><br/>
+\<a href="[https://www.hackerrank.com/](https://www.hackerrank.com/)">
+\<img src="[https://img.shields.io/badge/HackerRank-Java%20%26%20Algorithms-0B1120?style=for-the-badge&logo=hackerrank&logoColor=2EC866](https://img.shields.io/badge/HackerRank-Java%20%26%20Algorithms-0B1120?style=for-the-badge\&logo=hackerrank\&logoColor=2EC866)" />
+\</a>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=shiv4nsh-tiw4ri&theme=github-dark-blue&hide_border=true&background=0B1120&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Contribution Streak" />
-
-</div>
-
----
-
-## Beyond Coding
-
-- 📖 Exploring software architecture and system design.
-- 🧩 Enjoy solving challenging programming problems.
-- 🛠️ Building personal projects to learn by doing.
-- 🌱 Continuously improving my engineering skills.
+\</div>
 
 ---
 
-## Let's Connect
+## 📊 GitHub Analytics
 
-<div align="center">
+\<div align="center">
 
-<a href="https://github.com/shiv4nsh-tiw4ri">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
+\<img width="100%" src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shiv4nsh-tiw4ri&theme=github_dark](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shiv4nsh-tiw4ri\&theme=github_dark)" />
 
-<a href="YOUR_LINKEDIN_URL">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
+\</div>
 
-<br/><br/>
+\<div align="center">
 
-**Interested in technology, collaboration, or building something meaningful? Let's connect.**
+\<img width="49%" src="[https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shiv4nsh-tiw4ri&theme=github_dark](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shiv4nsh-tiw4ri\&theme=github_dark)" /> \<img width="49%" src="[https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shiv4nsh-tiw4ri&theme=github_dark](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shiv4nsh-tiw4ri\&theme=github_dark)" />
 
-<br/>
+\</div>
 
-*Building. Learning. Improving.*
+\<div align="center">
 
-</div>
+\<img width="49%" src="[https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shiv4nsh-tiw4ri&theme=github_dark](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shiv4nsh-tiw4ri\&theme=github_dark)" />
+\<img width="49%" src="[https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=shiv4nsh-tiw4ri&theme=github_dark&utcOffset=5.5](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=shiv4nsh-tiw4ri\&theme=github_dark\&utcOffset=5.5)" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:164E8A,100:38BDF8&height=100&section=footer" width="100%" alt="Footer Banner" />
+\</div>
+
+---
+
+## 🔥 GitHub Contribution Streak
+
+\<div align="center">
+
+\<img width="80%" src="[https://streak-stats.demolab.com?user=shiv4nsh-tiw4ri&theme=tokyonight&hide_border=true&border_radius=10&background=0B1120&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=38BDF8&dates=94A3B8](https://streak-stats.demolab.com?user=shiv4nsh-tiw4ri\&theme=tokyonight\&hide_border=true\&border_radius=10\&background=0B1120\&ring=38BDF8\&fire=38BDF8\&currStreakLabel=38BDF8\&sideLabels=38BDF8\&dates=94A3B8)" />
+
+\</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+\<div align="center">
+
+\<img src="[https://github-profile-trophy.vercel.app/?username=shiv4nsh-tiw4ri&theme=algolia&no-frame=true&no-bg=true&margin-w=4&row=1](https://github-profile-trophy.vercel.app/?username=shiv4nsh-tiw4ri\&theme=algolia\&no-frame=true\&no-bg=true\&margin-w=4\&row=1)" width="100%" />
+
+\</div>
+
+---
+
+## 🐍 Contribution Activity
+
+\<div align="center">
+
+\<img width="100%" src="[https://raw.githubusercontent.com/shiv4nsh-tiw4ri/shiv4nsh-tiw4ri/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/shiv4nsh-tiw4ri/shiv4nsh-tiw4ri/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake" />
+
+\</div>
+
+---
+
+## 🤝 Let's Connect!
+
+\<div align="center">
+
+\<a href="[https://github.com/shiv4nsh-tiw4ri](https://github.com/shiv4nsh-tiw4ri)">
+\<img src="[https://img.shields.io/badge/GitHub-0B1120?style=for-the-badge&logo=github&logoColor=38BDF8](https://img.shields.io/badge/GitHub-0B1120?style=for-the-badge\&logo=github\&logoColor=38BDF8)" />
+\</a>
+
+\<!-- Replace with your actual LinkedIn profile URL -->
+
+\<a href="YOUR_LINKEDIN_URL"> \<img src="[https://img.shields.io/badge/LinkedIn-0B1120?style=for-the-badge&logo=linkedin&logoColor=38BDF8](https://img.shields.io/badge/LinkedIn-0B1120?style=for-the-badge\&logo=linkedin\&logoColor=38BDF8)" /> \</a>
+
+\<br/>\<br/>
+
+### 💬 Have an interesting idea? Let's build something amazing together!
+
+### 💙 Code. Create. Innovate. Repeat.
+
+\</div>
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:164E8A,100:0B1120&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:38BDF8,50:164E8A,100:0B1120\&height=120\&section=footer)" width="100%" />
