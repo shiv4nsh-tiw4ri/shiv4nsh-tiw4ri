@@ -5,7 +5,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:164E8A,100:38BDF8&height=200&section=header&text=SHIVANSH&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=Frontend%20Developer%20%7C%20React.js%20%7C%20Full%20Stack%20Developer&descSize=15&descAlignY=58&animation=fadeIn" width="100%" />
 
-<h3>🚀 Frontend Developer | React.js Developer | Full Stack Enthusiast</h3>
+<h3> Frontend Developer | React.js Developer | Full Stack Enthusiast</h3>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Applications;React+%7C+Next.js+%7C+JavaScript;Exploring+Full+Stack+Development;Turning+Ideas+Into+Reality;Always+Learning+Something+New" alt="Typing SVG" />
 
